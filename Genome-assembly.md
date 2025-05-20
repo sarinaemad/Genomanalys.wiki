@@ -53,8 +53,7 @@ Canu operates in three main steps: correction, trimming, and assembly. Informati
 
 **Figure 1.** Informative output from the correction step of Canu.
 
-![Uploading Skärmavbild 2025-05-19 kl. 19.00.26.png…]()
-
+<img width="459" alt="Skärmavbild 2025-05-19 kl  19 00 26" src="https://github.com/user-attachments/assets/d476f857-2569-482d-893e-6329d4659a09" />
 
 **Figure 2.** Output from Canu: basic metrics for the genome assembly. 
 
