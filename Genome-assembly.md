@@ -1,6 +1,4 @@
-# Genome Assembly
-
-## Genome assembly of Pacbio reads using Canu
+# Genome assembly of Pacbio reads using Canu
  
 The first step I need to do in order to answer my research question - what genes could be potential targets for drug development against the bacterium E.faecium - is to create a genome assembly from the sequence reads I've been given.
  
