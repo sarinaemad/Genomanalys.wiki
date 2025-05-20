@@ -1,0 +1,1 @@
+##Preprocessing of Illumina reads with FastQC and Trimmomatic
