@@ -21,7 +21,7 @@ Below is the metadata of the first 2.7 Mbp contig, the largest contig.
 
 ## Questions for higher grader regarding genome assembly
 
-##€ 4. What does it mean to assemble genomic reads and what should the output be?
+### 4. What does it mean to assemble genomic reads and what should the output be?
 
 Since most DNA sequencing technologies cannot sequence a whole genome accurately in one go, the DNA is often sequenced in smaller overlapping fragments. Therefore, we need to perform genome assembly, assembling genomic reads through aligning and merging shorter DNA sequences. Through this, we obtain coherent sequences called contigs. The contigs are later used to form scaffolds and lastly the whole genome.
 
