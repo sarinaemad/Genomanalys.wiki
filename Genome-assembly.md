@@ -16,6 +16,7 @@ The E.Faceium genome consists of 1 chromosome and 6 plasmids, therefore I actual
 
  
 Below is the metadata of the first 2.7 Mbp contig, the largest contig. 
+
 >tig00000001 len=2763568 reads=11715 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-2763568
 
  
