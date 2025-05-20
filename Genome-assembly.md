@@ -17,6 +17,10 @@ Below is the metadata of the first 2.7 Mbp contig, the largest contig.
 
 >tig00000001 len=2763568 reads=11715 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-2763568
 
+# Genome assembly of Illumina/Nanopore with Spades 
+
+An extra analysis that I chose to do was to create another genome assembly, but from the sequences obtained from the Nanopore and Illumina technologies. From these reads, hybird assemblies using both short-read and long-read sequences can be created and sometimes be even better together because they combine the strengths from both technologies. A tool suitable for creating hybrid assemblies is Spades, which I decided to use. From Spades, more and shorter contigs are often obtained, which is also the case for me. I got 146 contigs from my run and the majority of them were extremely short. After around the 25th contig, they started getting extremely short. This tells me that the most important genome information probably is in those first 20-25 contigs. This also tells me that the Pacbio assembly is of higher quality since I got fewer contigs with less breaks and gaps. 
+
 # Questions for higher grader regarding genome assembly
 
 ## 4. What does it mean to assemble genomic reads and what should the output be?
