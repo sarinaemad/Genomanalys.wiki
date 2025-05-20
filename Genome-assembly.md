@@ -49,6 +49,8 @@ It also provides correction and trimming summaries.
 
 Canu operates in three main steps: correction, trimming, and assembly. Informative outputs were given from both correction and trimming, but mostly the correction output provided basic metric information.
 
+<img width="759" alt="Skärmavbild 2025-05-19 kl  19 00 03" src="https://github.com/user-attachments/assets/65969279-c05c-481a-8981-11dd686ac38d" />
+Figure 1: Informative output from the correction step
 ---
 
 ### 7. How many contigs do you expect? How many do you obtain?
