@@ -31,3 +31,15 @@ Below is some of the output from Quast showing the basic metrics.
 | GC (%)                          | 37.76%      |
 | # N's                           | 0           |
 | # N's per 100 kbp               | 0           |
+
+# Extra assembly evaluation with MUMmerplot 
+
+Another extra analysis I chose to do was assembly evaluation with another method. I chose to do this with MUMmeplot generates an alignment dot-plot comparing two aligned assemblies. I compared the two genome assemblies I had generated from Canu and Spades with each other. The result from MUMmerplot was a diagonal line which indicates that the assemblies largely correspond to each other. There are no breaks in the line and there are no off-diagonal lines which implies that there are no structural differences and misassemblies. 
+
+<img width="628" alt="Skärmavbild 2025-05-20 kl  17 51 07" src="https://github.com/user-attachments/assets/3031670b-ae5e-4ebd-a0e8-b6d700803b0e" />
+
+Figure 1: Output from MUMmerplot showing that the different assemblies align perfectly
+
+# Questions for higher grades
+
+
